@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="StravaGPX" version="1.1" schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>Fjeltlandsnuten-Blåbergdalen</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+    <time>2026-10-17T14:11:39.000Z</time>
+  </metadata>
+  <trk>
+    <name>Fjeltlandsnuten-Blåbergdalen</name>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="59.803746" lon="6.854962">
+        <ele>850.7</ele>
+        <time>2026-10-17T14:11:39.000Z</time>
+      </trkpt>
+      <trkpt lat="59.804763" lon="6.85376">
+        <ele>881.1</ele>
+        <time>2026-10-17T14:15:09.000Z</time>
+      </trkpt>
+      <trkpt lat="59.804954" lon="6.852799">
+        <ele>896.4</ele>
+        <time>2026-10-17T14:16:26.000Z</time>
+      </trkpt>
+      <trkpt lat="59.805506" lon="6.85271">
+        <ele>914</ele>
+        <time>2026-10-17T14:18:02.000Z</time>
+      </trkpt>
+      <trkpt lat="59.805724" lon="6.853011">
+        <ele>923.1</ele>
+        <time>2026-10-17T14:18:59.000Z</time>
+      </trkpt>
+      <trkpt lat="59.806584" lon="6.852383">
+        <ele>942.3</ele>
+        <time>2026-10-17T14:21:46.000Z</time>
+      </trkpt>
+      <trkpt lat="59.807698" lon="6.853491">
+        <ele>985.3</ele>
+        <time>2026-10-17T14:25:14.000Z</time>
+      </trkpt>
+      <trkpt lat="59.808325" lon="6.85576">
+        <ele>1008</ele>
+        <time>2026-10-17T14:29:03.000Z</time>
+      </trkpt>
+      <trkpt lat="59.809608" lon="6.855304">
+        <ele>1060.3</ele>
+        <time>2026-10-17T14:33:54.000Z</time>
+      </trkpt>
+      <trkpt lat="59.810197" lon="6.85593">
+        <ele>1084.4</ele>
+        <time>2026-10-17T14:35:42.000Z</time>
+      </trkpt>
+      <trkpt lat="59.811781" lon="6.856142">
+        <ele>1136</ele>
+        <time>2026-10-17T14:40:51.000Z</time>
+      </trkpt>
+      <trkpt lat="59.812692" lon="6.856828">
+        <ele>1153.1</ele>
+        <time>2026-10-17T14:42:29.000Z</time>
+      </trkpt>
+      <trkpt lat="59.812869" lon="6.856501">
+        <ele>1160.8</ele>
+        <time>2026-10-17T14:43:28.000Z</time>
+      </trkpt>
+      <trkpt lat="59.813344" lon="6.85797">
+        <ele>1157</ele>
+        <time>2026-10-17T14:45:28.000Z</time>
+      </trkpt>
+      <trkpt lat="59.813543" lon="6.859459">
+        <ele>1144.9</ele>
+        <time>2026-10-17T14:46:49.000Z</time>
+      </trkpt>
+      <trkpt lat="59.814888" lon="6.8595">
+        <ele>1153.1</ele>
+        <time>2026-10-17T14:49:28.000Z</time>
+      </trkpt>
+      <trkpt lat="59.815236" lon="6.859841">
+        <ele>1150.2</ele>
+        <time>2026-10-17T14:50:19.000Z</time>
+      </trkpt>
+      <trkpt lat="59.815471" lon="6.859743">
+        <ele>1154.7</ele>
+        <time>2026-10-17T14:50:45.000Z</time>
+      </trkpt>
+      <trkpt lat="59.815515" lon="6.859371">
+        <ele>1159.6</ele>
+        <time>2026-10-17T14:53:37.935Z</time>
+      </trkpt>
+      <trkpt lat="59.815515" lon="6.859371">
+        <ele>1154.4252844272369</ele>
+        <time>2026-10-17T14:53:37.935Z</time>
+      </trkpt>
+      <trkpt lat="59.81561474296918" lon="6.859098130936483">
+        <ele>1157.9610069495309</ele>
+        <time>2026-10-17T14:54:00.534Z</time>
+      </trkpt>
+      <trkpt lat="59.81587916197946" lon="6.858374753957656">
+        <ele>1160.9500482100316</ele>
+        <time>2026-10-17T14:55:00.443Z</time>
+      </trkpt>
+      <trkpt lat="59.81614358098973" lon="6.857651376978827">
+        <ele>1165.567908823978</ele>
+        <time>2026-10-17T14:56:00.352Z</time>
+      </trkpt>
+      <trkpt lat="59.816408" lon="6.856928">
+        <ele>1179.7090247014714</ele>
+        <time>2026-10-17T14:57:00.261Z</time>
+      </trkpt>
+      <trkpt lat="59.816408" lon="6.856928">
+        <ele>1184.8</ele>
+        <time>2026-10-17T14:57:00.261Z</time>
+      </trkpt>
+      <trkpt lat="59.8169" lon="6.857183">
+        <ele>1189.2</ele>
+        <time>2026-10-17T14:58:08.000Z</time>
+      </trkpt>
+      <trkpt lat="59.817653" lon="6.855432">
+        <ele>1208.9</ele>
+        <time>2026-10-17T15:01:10.000Z</time>
+      </trkpt>
+      <trkpt lat="59.817957" lon="6.855168">
+        <ele>1214.2</ele>
+        <time>2026-10-17T15:01:41.000Z</time>
+      </trkpt>
+      <trkpt lat="59.818115" lon="6.854347">
+        <ele>1219</ele>
+        <time>2026-10-17T15:03:06.000Z</time>
+      </trkpt>
+      <trkpt lat="59.817966" lon="6.853052">
+        <ele>1219.5</ele>
+        <time>2026-10-17T15:04:30.000Z</time>
+      </trkpt>
+      <trkpt lat="59.818258" lon="6.850818">
+        <ele>1220.8</ele>
+        <time>2026-10-17T15:29:56.000Z</time>
+      </trkpt>
+      <trkpt lat="59.819088" lon="6.850737">
+        <ele>1221.7</ele>
+        <time>2026-10-17T15:32:31.000Z</time>
+      </trkpt>
+      <trkpt lat="59.819563" lon="6.851724">
+        <ele>1222.4</ele>
+        <time>2026-10-17T15:34:00.000Z</time>
+      </trkpt>
+      <trkpt lat="59.820257" lon="6.852215">
+        <ele>1230.1</ele>
+        <time>2026-10-17T15:35:39.000Z</time>
+      </trkpt>
+      <trkpt lat="59.820822" lon="6.853737">
+        <ele>1249.7</ele>
+        <time>2026-10-17T15:38:04.000Z</time>
+      </trkpt>
+      <trkpt lat="59.822655" lon="6.853757">
+        <ele>1282.3</ele>
+        <time>2026-10-17T15:43:47.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

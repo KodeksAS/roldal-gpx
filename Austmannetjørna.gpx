@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="StravaGPX" version="1.1" schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>Austmannetjørna</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+    <time>2026-10-19T07:56:49.000Z</time>
+  </metadata>
+  <trk>
+    <name>Austmannetjørna</name>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="59.798024" lon="6.903001">
+        <ele>1002.8</ele>
+        <time>2026-10-19T07:56:49.000Z</time>
+      </trkpt>
+      <trkpt lat="59.798229" lon="6.902314">
+        <ele>1009.3</ele>
+        <time>2026-10-19T07:57:47.000Z</time>
+      </trkpt>
+      <trkpt lat="59.799136" lon="6.901647">
+        <ele>1034.5</ele>
+        <time>2026-10-19T08:00:30.000Z</time>
+      </trkpt>
+      <trkpt lat="59.800443" lon="6.899338">
+        <ele>1061.5</ele>
+        <time>2026-10-19T08:04:02.000Z</time>
+      </trkpt>
+      <trkpt lat="59.802472" lon="6.898036">
+        <ele>1097.7</ele>
+        <time>2026-10-19T08:11:42.000Z</time>
+      </trkpt>
+      <trkpt lat="59.803494" lon="6.898104">
+        <ele>1107.3</ele>
+        <time>2026-10-19T08:13:50.000Z</time>
+      </trkpt>
+      <trkpt lat="59.804363" lon="6.898822">
+        <ele>1123.2</ele>
+        <time>2026-10-19T08:15:42.000Z</time>
+      </trkpt>
+      <trkpt lat="59.805513" lon="6.898461">
+        <ele>1123.2</ele>
+        <time>2026-10-19T08:17:55.000Z</time>
+      </trkpt>
+      <trkpt lat="59.806529" lon="6.89916">
+        <ele>1131.2</ele>
+        <time>2026-10-19T08:21:07.000Z</time>
+      </trkpt>
+      <trkpt lat="59.80639" lon="6.900874">
+        <ele>1137.2</ele>
+        <time>2026-10-19T08:23:03.000Z</time>
+      </trkpt>
+      <trkpt lat="59.806711" lon="6.901752">
+        <ele>1137.4</ele>
+        <time>2026-10-19T08:24:27.000Z</time>
+      </trkpt>
+      <trkpt lat="59.807366" lon="6.902438">
+        <ele>1138</ele>
+        <time>2026-10-19T08:25:42.000Z</time>
+      </trkpt>
+      <trkpt lat="59.807972" lon="6.904942">
+        <ele>1140.8</ele>
+        <time>2026-10-19T08:28:43.000Z</time>
+      </trkpt>
+      <trkpt lat="59.809089" lon="6.905284">
+        <ele>1138.7</ele>
+        <time>2026-10-19T08:31:43.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
