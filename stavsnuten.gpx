@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Stavsnuten</name>
+        <link href="connect.garmin.com">
+            <text>Garmin Connect</text>
+        </link>
+        <time>2022-05-16T10:21:29.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Stavsnuten</name>
+        <trkseg>
+            <trkpt lat="59.84460784327797" lon="6.973506210100396">
+                <ele>1055.2784020760917</ele>
+                <time>2022-05-16T10:21:29.000Z</time>
+            </trkpt>
+            <trkpt lat="59.844622481145436" lon="6.974400857276506">
+                <ele>1061.0305698934594</ele>
+                <time>2022-05-16T10:22:37.334Z</time>
+            </trkpt>
+            <trkpt lat="59.84463711901291" lon="6.975295504452617">
+                <ele>1066.6956611795401</ele>
+                <time>2022-05-16T10:23:45.668Z</time>
+            </trkpt>
+            <trkpt lat="59.844651756880374" lon="6.976190151628726">
+                <ele>1074.3823146734146</ele>
+                <time>2022-05-16T10:24:54.002Z</time>
+            </trkpt>
+            <trkpt lat="59.84466639474784" lon="6.977084798804837">
+                <ele>1078.923908226568</ele>
+                <time>2022-05-16T10:26:02.336Z</time>
+            </trkpt>
+            <trkpt lat="59.84468103261531" lon="6.977979445980947">
+                <ele>1077.367358494989</ele>
+                <time>2022-05-16T10:27:10.670Z</time>
+            </trkpt>
+            <trkpt lat="59.84469567048278" lon="6.978874093157057">
+                <ele>1081.7543250950891</ele>
+                <time>2022-05-16T10:28:19.004Z</time>
+            </trkpt>
+            <trkpt lat="59.844710308350244" lon="6.979768740333167">
+                <ele>1085.2776150963202</ele>
+                <time>2022-05-16T10:29:27.338Z</time>
+            </trkpt>
+            <trkpt lat="59.84472494621772" lon="6.980663387509277">
+                <ele>1087.9313786639118</ele>
+                <time>2022-05-16T10:30:35.672Z</time>
+            </trkpt>
+            <trkpt lat="59.84473958408518" lon="6.981558034685388">
+                <ele>1098.8035392986963</ele>
+                <time>2022-05-16T10:31:44.006Z</time>
+            </trkpt>
+            <trkpt lat="59.84475422195265" lon="6.982452681861497">
+                <ele>1105.676994573218</ele>
+                <time>2022-05-16T10:32:52.340Z</time>
+            </trkpt>
+            <trkpt lat="59.84476885982012" lon="6.983347329037608">
+                <ele>1109.7490243158327</ele>
+                <time>2022-05-16T10:34:00.674Z</time>
+            </trkpt>
+            <trkpt lat="59.84478349768759" lon="6.984241976213718">
+                <ele>1115.9307628882536</ele>
+                <time>2022-05-16T10:35:09.008Z</time>
+            </trkpt>
+            <trkpt lat="59.84479813555505" lon="6.985136623389828">
+                <ele>1119.9785084557927</ele>
+                <time>2022-05-16T10:36:17.342Z</time>
+            </trkpt>
+            <trkpt lat="59.844812" lon="6.985984">
+                <ele>1125.6221450249914</ele>
+                <time>2022-05-16T10:37:22.065Z</time>
+            </trkpt>
+            <trkpt lat="59.844812" lon="6.985984">
+                <ele>1107.8</ele>
+                <time>2022-05-16T10:37:22.065Z</time>
+            </trkpt>
+            <trkpt lat="59.848566" lon="7.001398">
+                <ele>1233.6</ele>
+                <time>2022-05-16T10:55:38.065Z</time>
+            </trkpt>
+            <trkpt lat="59.851719" lon="7.004277">
+                <ele>1293.2</ele>
+                <time>2022-05-16T11:04:42.065Z</time>
+            </trkpt>
+            <trkpt lat="59.854145" lon="7.002001">
+                <ele>1395.2</ele>
+                <time>2022-05-16T11:16:22.065Z</time>
+            </trkpt>
+            <trkpt lat="59.857053" lon="7.00302">
+                <ele>1551.8</ele>
+                <time>2022-05-16T11:30:27.065Z</time>
+            </trkpt>
+            <trkpt lat="59.860282" lon="7.006929">
+                <ele>1645.4</ele>
+                <time>2022-05-16T11:40:32.065Z</time>
+            </trkpt>
+            <trkpt lat="59.859645" lon="7.010117">
+                <ele>1676.6</ele>
+                <time>2022-05-16T11:45:40.065Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

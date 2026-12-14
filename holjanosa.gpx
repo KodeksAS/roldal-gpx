@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Høljanosa</name>
+        <link href="http://www.garmin.com">
+            <text>Garmin International</text>
+        </link>
+        <time>2017-05-12T20:37:29.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Høljanosa</name>
+        <trkseg>
+            <trkpt lat="59.854608" lon="6.927928">
+                <ele>971.97</ele>
+                <time>2017-05-12T09:36:43.000Z</time>
+            </trkpt>
+            <trkpt lat="59.85628" lon="6.925291">
+                <ele>938.67</ele>
+                <time>2017-05-12T09:42:02.000Z</time>
+            </trkpt>
+            <trkpt lat="59.858793" lon="6.928048">
+                <ele>946.29</ele>
+                <time>2017-05-12T09:49:21.000Z</time>
+            </trkpt>
+            <trkpt lat="59.859926" lon="6.93056">
+                <ele>972.17</ele>
+                <time>2017-05-12T09:53:19.000Z</time>
+            </trkpt>
+            <trkpt lat="59.861865" lon="6.929518">
+                <ele>1032.06</ele>
+                <time>2017-05-12T10:01:41.000Z</time>
+            </trkpt>
+            <trkpt lat="59.863893" lon="6.923239">
+                <ele>1127.32</ele>
+                <time>2017-05-12T10:17:03.000Z</time>
+            </trkpt>
+            <trkpt lat="59.86394" lon="6.921748">
+                <ele>1160.04</ele>
+                <time>2017-05-12T10:23:27.000Z</time>
+            </trkpt>
+            <trkpt lat="59.865176" lon="6.920128">
+                <ele>1248.23</ele>
+                <time>2017-05-12T10:36:26.000Z</time>
+            </trkpt>
+            <trkpt lat="59.86504" lon="6.917528">
+                <ele>1283.19</ele>
+                <time>2017-05-12T10:42:12.000Z</time>
+            </trkpt>
+            <trkpt lat="59.863218" lon="6.913632">
+                <ele>1282</ele>
+                <time>2017-05-12T10:52:14.000Z</time>
+            </trkpt>
+            <trkpt lat="59.864154" lon="6.906139">
+                <ele>1369.14</ele>
+                <time>2017-05-12T11:01:11.000Z</time>
+            </trkpt>
+            <trkpt lat="59.864821" lon="6.905345">
+                <ele>1397.82</ele>
+                <time>2017-05-12T11:03:37.000Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

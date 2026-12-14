@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Sveigen</name>
+        <link href="connect.garmin.com">
+            <text>Garmin Connect</text>
+        </link>
+        <time>2022-05-16T12:52:05.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Sveigen</name>
+        <trkseg>
+            <trkpt lat="59.849932" lon="7.088499">
+                <ele>999</ele>
+                <time>2022-05-16T12:52:05.000Z</time>
+            </trkpt>
+            <trkpt lat="59.847099" lon="7.060286">
+                <ele>1054.6</ele>
+                <time>2022-05-16T13:12:01.000Z</time>
+            </trkpt>
+            <trkpt lat="59.844034" lon="7.055965">
+                <ele>1089</ele>
+                <time>2022-05-16T13:17:44.000Z</time>
+            </trkpt>
+            <trkpt lat="59.842787" lon="7.055353">
+                <ele>1102.4</ele>
+                <time>2022-05-16T13:19:57.000Z</time>
+            </trkpt>
+            <trkpt lat="59.842406" lon="7.05643">
+                <ele>1113.8</ele>
+                <time>2022-05-16T13:21:22.000Z</time>
+            </trkpt>
+            <trkpt lat="59.838114" lon="7.049613">
+                <ele>1220.4</ele>
+                <time>2022-05-16T13:47:15.000Z</time>
+            </trkpt>
+            <trkpt lat="59.837722" lon="7.052683">
+                <ele>1280.2</ele>
+                <time>2022-05-16T13:55:53.000Z</time>
+            </trkpt>
+            <trkpt lat="59.835435" lon="7.051325">
+                <ele>1366.6</ele>
+                <time>2022-05-16T14:08:33.000Z</time>
+            </trkpt>
+            <trkpt lat="59.834192" lon="7.053822">
+                <ele>1443</ele>
+                <time>2022-05-16T14:16:45.000Z</time>
+            </trkpt>
+            <trkpt lat="59.833987" lon="7.058212">
+                <ele>1465.4</ele>
+                <time>2022-05-16T14:22:07.000Z</time>
+            </trkpt>
+            <trkpt lat="59.835276" lon="7.063831">
+                <ele>1478</ele>
+                <time>2022-05-16T14:27:39.000Z</time>
+            </trkpt>
+            <trkpt lat="59.835281" lon="7.074688">
+                <ele>1521.2</ele>
+                <time>2022-05-16T14:37:42.000Z</time>
+            </trkpt>
+            <trkpt lat="59.833324" lon="7.076959">
+                <ele>1546.4</ele>
+                <time>2022-05-16T14:42:57.000Z</time>
+            </trkpt>
+            <trkpt lat="59.83103" lon="7.076877">
+                <ele>1583.4</ele>
+                <time>2022-05-16T15:09:37.000Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

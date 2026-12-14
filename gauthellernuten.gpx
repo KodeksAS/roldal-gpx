@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Gauthellernuten OK</name>
+        <link href="http://www.garmin.com">
+            <text>Garmin International</text>
+        </link>
+        <time>2025-07-15T07:07:31.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Gauthellernuten OK</name>
+        <trkseg>
+            <trkpt lat="59.854123" lon="6.929278">
+                <ele>976.17</ele>
+                <time>2025-04-21T11:05:47.000Z</time>
+            </trkpt>
+            <trkpt lat="59.852337" lon="6.926904">
+                <ele>1009.34</ele>
+                <time>2025-04-21T11:07:56.000Z</time>
+            </trkpt>
+            <trkpt lat="59.850239" lon="6.930095">
+                <ele>1024.17</ele>
+                <time>2025-04-21T11:50:07.000Z</time>
+            </trkpt>
+            <trkpt lat="59.842441" lon="6.924295">
+                <ele>1170.2</ele>
+                <time>2025-04-21T11:59:12.000Z</time>
+            </trkpt>
+            <trkpt lat="59.842719" lon="6.919497">
+                <ele>1238</ele>
+                <time>2025-04-21T12:02:33.000Z</time>
+            </trkpt>
+            <trkpt lat="59.841342" lon="6.916951">
+                <ele>1277.53468945983</ele>
+                <time>2025-04-21T12:04:31.160Z</time>
+            </trkpt>
+            <trkpt lat="59.841850828499645" lon="6.912707044116161">
+                <ele>1315.301999378611</ele>
+                <time>2025-04-21T12:09:27.000Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

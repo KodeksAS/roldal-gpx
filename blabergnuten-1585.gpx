@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Blåbergnuten OK</name>
+        <link href="http://www.garmin.com">
+            <text>Garmin International</text>
+        </link>
+        <time>2018-02-05T18:31:49.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Blåbergnuten OK</name>
+        <trkseg>
+            <trkpt lat="59.839199" lon="6.988806">
+                <ele>1087.39</ele>
+                <time>2018-02-03T07:46:10.000Z</time>
+            </trkpt>
+            <trkpt lat="59.838867" lon="6.989244">
+                <ele>1081.62</ele>
+                <time>2018-02-03T07:56:24.000Z</time>
+            </trkpt>
+            <trkpt lat="59.838186" lon="6.987112">
+                <ele>1038.84</ele>
+                <time>2018-02-03T07:57:17.000Z</time>
+            </trkpt>
+            <trkpt lat="59.837622" lon="6.988181">
+                <ele>1028.75</ele>
+                <time>2018-02-03T07:58:17.000Z</time>
+            </trkpt>
+            <trkpt lat="59.836623" lon="6.988116">
+                <ele>1025.38</ele>
+                <time>2018-02-03T08:07:44.000Z</time>
+            </trkpt>
+            <trkpt lat="59.832172" lon="6.985832">
+                <ele>1038.36</ele>
+                <time>2018-02-03T08:14:12.000Z</time>
+            </trkpt>
+            <trkpt lat="59.830667" lon="6.986126">
+                <ele>1047.01</ele>
+                <time>2018-02-03T08:16:42.000Z</time>
+            </trkpt>
+            <trkpt lat="59.830041" lon="6.984967">
+                <ele>1061.91</ele>
+                <time>2018-02-03T08:18:44.000Z</time>
+            </trkpt>
+            <trkpt lat="59.826693" lon="6.984759">
+                <ele>1086.43</ele>
+                <time>2018-02-03T08:24:56.000Z</time>
+            </trkpt>
+            <trkpt lat="59.826143" lon="6.983871">
+                <ele>1102.29</ele>
+                <time>2018-02-03T08:26:46.000Z</time>
+            </trkpt>
+            <trkpt lat="59.826774" lon="6.981927">
+                <ele>1115.75</ele>
+                <time>2018-02-03T08:29:13.000Z</time>
+            </trkpt>
+            <trkpt lat="59.826949" lon="6.974599">
+                <ele>1162.85</ele>
+                <time>2018-02-03T08:37:13.000Z</time>
+            </trkpt>
+            <trkpt lat="59.824626" lon="6.973323">
+                <ele>1178.23</ele>
+                <time>2018-02-03T08:40:49.000Z</time>
+            </trkpt>
+            <trkpt lat="59.823338" lon="6.971275">
+                <ele>1205.63</ele>
+                <time>2018-02-03T08:44:20.000Z</time>
+            </trkpt>
+            <trkpt lat="59.823028" lon="6.965318">
+                <ele>1238.32</ele>
+                <time>2018-02-03T08:51:02.000Z</time>
+            </trkpt>
+            <trkpt lat="59.819597" lon="6.959269">
+                <ele>1276.29</ele>
+                <time>2018-02-03T08:59:01.000Z</time>
+            </trkpt>
+            <trkpt lat="59.818811" lon="6.958958">
+                <ele>1279.17</ele>
+                <time>2018-02-03T09:00:13.000Z</time>
+            </trkpt>
+            <trkpt lat="59.818491" lon="6.9572">
+                <ele>1294.07</ele>
+                <time>2018-02-03T09:02:03.000Z</time>
+            </trkpt>
+            <trkpt lat="59.815471" lon="6.957794">
+                <ele>1346.94</ele>
+                <time>2018-02-03T09:09:21.000Z</time>
+            </trkpt>
+            <trkpt lat="59.81145" lon="6.954043">
+                <ele>1462.3</ele>
+                <time>2018-02-03T09:38:01.000Z</time>
+            </trkpt>
+            <trkpt lat="59.810356" lon="6.954473">
+                <ele>1486.34</ele>
+                <time>2018-02-03T09:41:11.000Z</time>
+            </trkpt>
+            <trkpt lat="59.810016" lon="6.953796">
+                <ele>1503.16</ele>
+                <time>2018-02-03T09:42:33.000Z</time>
+            </trkpt>
+            <trkpt lat="59.809173" lon="6.956591">
+                <ele>1542.57</ele>
+                <time>2018-02-03T09:49:05.000Z</time>
+            </trkpt>
+            <trkpt lat="59.806949" lon="6.958046">
+                <ele>1557.95</ele>
+                <time>2018-02-03T09:54:51.000Z</time>
+            </trkpt>
+            <trkpt lat="59.806949" lon="6.958046">
+                <ele>1547.777008470081</ele>
+                <time>2018-02-03T09:54:51.000Z</time>
+            </trkpt>
+            <trkpt lat="59.80679708740685" lon="6.957204475623978">
+                <ele>1546.3654501114572</ele>
+                <time>2018-02-03T09:55:46.049Z</time>
+            </trkpt>
+            <trkpt lat="59.80664517481369" lon="6.9563629512479555">
+                <ele>1547.0389643685216</ele>
+                <time>2018-02-03T09:56:41.098Z</time>
+            </trkpt>
+            <trkpt lat="59.806493262220535" lon="6.955521426871933">
+                <ele>1535.1001383028458</ele>
+                <time>2018-02-03T09:57:36.147Z</time>
+            </trkpt>
+            <trkpt lat="59.806341349627374" lon="6.954679902495911">
+                <ele>1519.7881964921717</ele>
+                <time>2018-02-03T09:58:31.197Z</time>
+            </trkpt>
+            <trkpt lat="59.80618943703422" lon="6.9538383781198885">
+                <ele>1520.913416869097</ele>
+                <time>2018-02-03T09:59:26.247Z</time>
+            </trkpt>
+            <trkpt lat="59.80603752444106" lon="6.9529968537438664">
+                <ele>1533.6523549434273</ele>
+                <time>2018-02-03T10:00:21.297Z</time>
+            </trkpt>
+            <trkpt lat="59.80590188604927" lon="6.952245480795483">
+                <ele>1543.455269278743</ele>
+                <time>2018-02-03T10:01:10.450Z</time>
+            </trkpt>
+            <trkpt lat="59.80604252936613" lon="6.951396250158422">
+                <ele>1552.8566589828608</ele>
+                <time>2018-02-03T10:02:05.500Z</time>
+            </trkpt>
+            <trkpt lat="59.806183172683" lon="6.95054701952136">
+                <ele>1558.9605308907594</ele>
+                <time>2018-02-03T10:03:00.550Z</time>
+            </trkpt>
+            <trkpt lat="59.80632381599986" lon="6.949697788884299">
+                <ele>1565.8397827937322</ele>
+                <time>2018-02-03T10:03:55.600Z</time>
+            </trkpt>
+            <trkpt lat="59.80646445931673" lon="6.948848558247238">
+                <ele>1566.138878217036</ele>
+                <time>2018-02-03T10:04:50.650Z</time>
+            </trkpt>
+            <trkpt lat="59.80660510263359" lon="6.947999327610177">
+                <ele>1576.823091329443</ele>
+                <time>2018-02-03T10:05:45.699Z</time>
+            </trkpt>
+            <trkpt lat="59.806702842396135" lon="6.947409156653862">
+                <ele>1580.3245905133754</ele>
+                <time>2018-02-03T10:06:23.955Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

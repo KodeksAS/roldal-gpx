@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+    <metadata>
+        <name>V Klentenuten</name>
+        <link href="connect.garmin.com">
+            <text>Garmin Connect</text>
+        </link>
+        <time>2025-03-22T11:28:05.000Z</time>
+    </metadata>
+    <trk>
+        <name>V Klentenuten</name>
+        <trkseg>
+            <trkpt lat="59.87223" lon="6.8773">
+                <ele>661</ele>
+                <time>2025-03-22T13:14:28.000Z</time>
+            </trkpt>
+            <trkpt lat="59.876088" lon="6.882007">
+                <ele>721</ele>
+                <time>2025-03-22T13:16:50.000Z</time>
+            </trkpt>
+            <trkpt lat="59.876845" lon="6.880455">
+                <ele>751.2</ele>
+                <time>2025-03-22T13:18:25.000Z</time>
+            </trkpt>
+            <trkpt lat="59.876048" lon="6.877299">
+                <ele>771.4</ele>
+                <time>2025-03-22T13:19:21.000Z</time>
+            </trkpt>
+            <trkpt lat="59.880004" lon="6.872341">
+                <ele>842.6</ele>
+                <time>2025-03-22T13:24:09.000Z</time>
+            </trkpt>
+            <trkpt lat="59.879413" lon="6.870563">
+                <ele>855.8</ele>
+                <time>2025-03-22T13:24:53.000Z</time>
+            </trkpt>
+            <trkpt lat="59.881703" lon="6.872777">
+                <ele>880.4</ele>
+                <time>2025-03-22T13:27:09.000Z</time>
+            </trkpt>
+            <trkpt lat="59.882883" lon="6.865597">
+                <ele>931.6</ele>
+                <time>2025-03-22T13:30:51.000Z</time>
+            </trkpt>
+            <trkpt lat="59.883221" lon="6.867614">
+                <ele>938.6</ele>
+                <time>2025-03-22T13:31:41.000Z</time>
+            </trkpt>
+            <trkpt lat="59.885004" lon="6.865538">
+                <ele>975</ele>
+                <time>2025-03-22T13:35:01.000Z</time>
+            </trkpt>
+            <trkpt lat="59.886986" lon="6.867785">
+                <ele>999.6</ele>
+                <time>2025-03-22T13:36:04.000Z</time>
+            </trkpt>
+            <trkpt lat="59.887428" lon="6.864723">
+                <ele>1023.8</ele>
+                <time>2025-03-22T13:37:45.000Z</time>
+            </trkpt>
+            <trkpt lat="59.891607" lon="6.873444">
+                <ele>1083</ele>
+                <time>2025-03-22T13:43:12.000Z</time>
+            </trkpt>
+            <trkpt lat="59.893925" lon="6.873544">
+                <ele>1103</ele>
+                <time>2025-03-22T13:45:51.000Z</time>
+            </trkpt>
+            <trkpt lat="59.894214" lon="6.87648">
+                <ele>1115.4</ele>
+                <time>2025-03-22T13:47:32.000Z</time>
+            </trkpt>
+            <trkpt lat="59.897054" lon="6.876496">
+                <ele>1136.8</ele>
+                <time>2025-03-22T13:50:14.000Z</time>
+            </trkpt>
+            <trkpt lat="59.897171" lon="6.878812">
+                <ele>1152.2</ele>
+                <time>2025-03-22T13:51:02.000Z</time>
+            </trkpt>
+            <trkpt lat="59.900571" lon="6.880852">
+                <ele>1179.2</ele>
+                <time>2025-03-22T13:56:02.000Z</time>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>
